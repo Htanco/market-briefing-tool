@@ -1,7 +1,7 @@
-WTI fell hard this week, down $5.19 (-5.4%) to $90.78, a sharp move that lines up with the trailing 8-week vol reading of 6.3%, so this wasn't an outlier relative to recent choppiness, just a big print in one direction. Headlines point to supply-side easing as the driver — multiple wires citing "ample global supplies" and fading supply concerns — consistent with the price action, though we don't have a specific catalyst (OPEC+ comments, Russian flows, etc.) to pin it on.
+WTI closed the week at $82.78, down $5.21 (-5.9%) from $87.99. That's a big move - weekly vol is running at 5.23% (8-week stdev), so this isn't out of line with recent choppiness, but it's a sharp directional break lower.
 
-Inventories added 3.38M bbls, a build against a trailing 8-week average draw of ~1.1M, so the surprise is a meaningful +4.5M swing versus recent trend. That build supports the "ample supply" narrative in the headlines and adds some fundamental backing to the price drop rather than it being purely sentiment-driven.
+Inventories rose 3.288mm bbls, a swing of +4.34mm vs. the trailing 8-week average pace (which has been drawing down ~1.05mm/wk). That's a meaningful surprise in build direction, and headlines about "four straight inventory builds" and the build "surging past expectations" line up with that - the data this week fits a pattern rather than being a one-off. One headline notes crude "tumbled as inventory data overshadowed Gulf supply disruption concerns," which is consistent with the price action: supply-side risk premium getting outweighed by actual stock builds.
 
-Other headlines (Qaiyarah tender, Kenya's Lokichar start-up) are more structural/longer-term supply additions, not likely to be moving price this week specifically, but worth flagging as part of the broader supply growth backdrop.
+Net: price down sharply on a confirmed inventory build that broke the recent drawdown trend, with the market apparently discounting geopolitical/supply risk in favor of the hard data. No read-through yet on demand-side cause - headlines don't give us one.
 
-Watch: next week's inventory print for confirmation of a genuine trend change versus a one-off build.
+Watch item: next week's inventory print - a fifth consecutive build would reinforce the bearish trend; a reversal back to draws could signal this week was noise.
