@@ -1,9 +1,5 @@
-Henry Hub firmed modestly this week, up 6 cents (1.9%) to $3.29, though the headline tape is mixed - some outlets flagging softer cash prices and a "walk the tightrope" tone for futures. Net the headlines don't point to a clean directional story; this looks like a market chopping around rather than trending.
+Henry Hub dropped sharply this week, settling at $2.94 vs $3.29 prior, down 10.6%. That's a big weekly move and lines up with the trailing 8-week vol reading of 9.36%, so this isn't an outlier blip — the market's been choppy.
 
-The storage print is the more notable data point: a 24 Bcf draw versus an 8-week average build of +55.4 Bcf, a swing of roughly 79 Bcf. That's a sharp shift from recent weeks and likely reflects the start of seasonal withdrawal season rather than any supply disruption - nothing in the headlines suggests otherwise. Storage sits at 3,834 Bcf.
+Storage came in at 3,834 Bcf, down 24 Bcf week-on-week, but the key number is the surprise: -79.4 Bcf versus the recent 8-week average build/draw pace. That's a meaningfully smaller draw than the recent trend, which reads as bearish for balances even as we move into the withdrawal season. Headlines pointing to "benign weather" and "storage surplus threatens to swell" are consistent with that — mild temps are limiting heating demand and keeping withdrawals light, which is likely the proximate driver of both the storage miss and the price slide. The infrastructure/bottleneck headline (gas with no place to go) also fits the surplus narrative directionally, though we shouldn't overweight a single trade-press piece.
 
-Worth noting the disconnect with Europe, where gas prices are reportedly down 4-4.5% on rising LNG flows - that's a bearish global backdrop that hasn't fed through to Henry Hub yet, consistent with HH trading more on domestic weather/storage than international LNG arb this week.
-
-Realized vol remains elevated at 8.4% (weekly stdev, trailing 8 weeks), so don't read too much into single-week price moves.
-
-Watch: next week's storage report for confirmation that the draw pace is accelerating into winter withdrawal season, not a one-off.
+Watch item: next week's storage report and any shift in the weather forecast — if mild conditions persist into mid-December, expect continued pressure on prices as the market prices in a fatter surplus heading into peak winter demand.
