@@ -1,7 +1,7 @@
-KC HRW cash bid edged up to $7.08/bu from $7.05, a 0.4% gain — a quiet week price-wise, consistent with the trailing 8-week vol reading of 1.86%, which isn't elevated.
+KC HRW cash firmed to $7.08/bu, up 0.93% on the week, a modest move that's well within the recent volatility range (8-week stdev ~1.9%). Nothing dramatic here, just a grind higher.
 
-Export sales data (national, all wheat classes, week ending 11/26) came in well above pace: 836,161 tonnes net sales vs. the 8-week average of 436,402 tonnes, a surprise of roughly +400k tonnes. That's a notably strong sales week, though one of the headlines flags "weak US exports" elsewhere, so worth checking whether this is a one-off or a genuine pickup before reading too much into it.
+Export sales (national, all wheat classes, week ending 12/3) came in at 399,883 tonnes, running about 85,000 tonnes below the trailing 8-week average pace of ~484,000. That's a soft print, and it lines up with the recurring "exports remain slow" theme in this week's headlines — worth noting as corroboration, though the headlines predate the cash price uptick, so they're not explaining the price move itself. The fund-flow headlines (six-month low, fund slipping) suggest spec positioning has been heavy short, which could help explain why a small bullish nudge produced an outsized percentage gain in cash.
 
-Headlines point to Black Sea shipping risk (fresh attacks, disruptions) as the likely driver of the modest price support, with Russia's large 2026 wheat harvest (95.5 mln tonnes) and expanding export reach (new Thai supply deal) acting as a counterweight capping bigger gains. The European market reportedly softened on the same Black Sea risk narrative, which is a bit counterintuitive and suggests the market's read on this is still unsettled.
+The Ukraine production headline is a longer-horizon global supply story and not something I'd tie to this week's domestic cash or sales numbers directly — flagging it as background, not a driver.
 
-Watch: next ESR release to see if the export-sales surge holds or reverts toward the 8-week average, which would clarify whether this week was a genuine demand shift or a timing anomaly.
+Watch item: next ESR release to see if the sales pace stabilizes or continues trending below the 8-week average, which would reinforce the slow-export narrative.
