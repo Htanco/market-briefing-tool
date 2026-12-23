@@ -1,9 +1,5 @@
-WTI fell 2.9% on the week to $82.89, giving back last week's gain. Move was sizeable but within the recent volatility regime (8wk stdev running 5.2%).
+WTI closed the week at $80.87, down $2.02 (-2.4%) from $82.89. Move lines up with the headlines: easing of Iran/Strait of Hormuz risk premium (Trump ruling out immediate military action) removed geopolitical bid, and a reported crude build added downside pressure. Realized vol (8wk stdev of weekly % moves) sits at 3.59%, so this week's drop is within a normal range, not a standout outlier.
 
-Inventories drew down 2.07mm bbls, a notable swing versus the 8-week average build of ~1.1mm bbls (surprise of -3.2mm). Headlines reference an "unexpected" crude draw and a bounce off four-month lows, which lines up directionally with the inventory data — though note those stories reference WTI around $78, so timing/levels don't fully reconcile with our price series. Treat as supportive context, not confirmation.
+Inventory data is a bit of a mixed signal versus the headline narrative. Our series shows stocks up only 828k bbl, well below the trailing 8-week average build of ~1,245k, leaving a negative surprise of -417.5k (i.e., a smaller build than recent trend, not the "surprise build" framing in the headline). Possible the headline is referencing Cushing specifically or a different reporting cut (API vs EIA) than what's in this series - worth reconciling before we lean on it. SPR draw continuing for a 10th straight week adds a modest offsetting supply factor not fully reflected in commercial stock change.
 
-Mixed signals otherwise: one headline ties oil strength to dollar strength and higher yields, which is a bit unusual (typically inverse), so don't lean on that read. OPEC Sec Gen pushing back on a 2027 surplus narrative is a modest longer-dated bullish data point but not relevant to this week's move.
-
-Net: price down, inventory tighter than trend — somewhat conflicting signals (bullish stock draw, bearish price action). Possible demand-side weakness or positioning unwind offsetting the draw.
-
-Watch: next week's inventory report for confirmation of a genuine draw trend versus one-off noise, especially given the reported price/inventory mismatch in headlines.
+Watch item: confirm whether the inventory build discrepancy is a timing/source issue (API vs EIA, Cushing-specific) before the next print, since it affects how we read the supply side of this selloff.
